@@ -1,0 +1,6 @@
+{
+  "name": "Aprende español con Muñeca Brava",
+  "description": "Plataforma interactiva para aprender español argentino con subtítulos sincronizados y traducciones al armenio de Muñeca Brava.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
